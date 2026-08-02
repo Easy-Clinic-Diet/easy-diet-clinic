@@ -1,0 +1,143 @@
+/* =====================================================
+   RESPONSIVE DESIGN (responsive.css)
+===================================================== */
+
+/* -----------------------------------------
+   TABLET & SMALL DESKTOP (Max 992px)
+----------------------------------------- */
+@media (max-width: 992px) {
+    /* Header & Navigation */
+    .edc-nav-toggle {
+        display: block;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        z-index: 1000;
+        position: relative;
+    }
+
+    .edc-nav-toggle span {
+        display: block;
+        width: 28px;
+        height: 3px;
+        background: var(--primary-color);
+        margin: 6px auto;
+        border-radius: 3px;
+        transition: var(--transition-normal);
+    }
+
+    /* Hamburger Animation to 'X' */
+    .edc-nav-toggle.active span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+    .edc-nav-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .edc-nav-toggle.active span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+
+    /* Slide-out Mobile Menu */
+    .edc-nav-list {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 300px;
+        height: 100vh;
+        background: var(--bg-surface);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: var(--space-6);
+        box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+        transition: right 0.4s ease-in-out;
+        z-index: 999;
+    }
+
+    .edc-nav-list.active {
+        right: 0;
+    }
+
+    .edc-nav-link {
+        font-size: 1.2rem;
+    }
+
+    .edc-navbar-btn {
+        display: none; /* Hide header button on mobile to save space */
+    }
+
+    /* Layout Grids */
+    .edc-hero-grid,
+    .edc-about-grid,
+    .edc-contact-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: var(--space-8);
+    }
+
+    /* Alignment Adjustments */
+    .edc-hero-actions,
+    .edc-hero-stats {
+        justify-content: center;
+    }
+
+    .edc-hero-subtitle {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .edc-feature-list li {
+        justify-content: center;
+    }
+
+    .edc-contact-info {
+        order: 2; /* Move text below the form on mobile */
+    }
+    .edc-contact-action {
+        order: 1;
+    }
+}
+
+/* -----------------------------------------
+   MOBILE PHONES (Max 768px)
+----------------------------------------- */
+@media (max-width: 768px) {
+    /* Typography Adjustments */
+    .edc-hero-title {
+        font-size: 2.8rem;
+    }
+
+    .edc-section-title {
+        font-size: 2.2rem;
+    }
+
+    .edc-announcement-text {
+        font-size: 0.8rem;
+    }
+    
+    .edc-announcement-phone span {
+        display: none; /* Show only icon on small phones to save space */
+    }
+
+    /* Button Adjustments */
+    .edc-hero-actions {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto var(--space-10);
+    }
+
+    /* Placeholder Sizing */
+    .edc-hero-image-placeholder {
+        height: 350px;
+    }
+
+    .edc-founder-placeholder {
+        height: 400px;
+    }
+
+    /* Section Padding */
+    .edc-section {
+        padding: var(--space-10) 0;
+    }
+}
