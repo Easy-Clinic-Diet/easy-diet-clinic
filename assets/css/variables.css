@@ -1,0 +1,62 @@
+/* =====================================================
+   ROOT VARIABLES (variables.css)
+===================================================== */
+
+:root {
+    /* Brand Colors */
+    --primary-color: #2E7D32;    /* Healthcare Green */
+    --secondary-color: #4CAF50;  /* Lighter Green */
+    --accent-color: #C8A45D;     /* Premium Gold */
+    
+    /* UI Colors */
+    --bg-main: #F8FAF7;          /* Soft Off-White Background */
+    --bg-surface: #FFFFFF;       /* Pure White Cards */
+    
+    /* Text Colors */
+    --text-primary: #1F2937;     /* Dark Gray for High Contrast */
+    --text-muted: #6B7280;       /* Medium Gray for Secondary Text */
+    --text-light: #FFFFFF;       /* White Text */
+    
+    /* Typography */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+    --font-ui: 'Poppins', sans-serif;
+    
+    /* Spacing System */
+    --space-1: 0.25rem;  /* 4px */
+    --space-2: 0.5rem;   /* 8px */
+    --space-3: 0.75rem;  /* 12px */
+    --space-4: 1rem;     /* 16px */
+    --space-6: 1.5rem;   /* 24px */
+    --space-8: 2rem;     /* 32px */
+    --space-10: 2.5rem;  /* 40px */
+    --space-12: 3rem;    /* 48px */
+    --space-16: 4rem;    /* 64px */
+    --space-24: 6rem;    /* 96px */
+    
+    /* Layout */
+    --header-height: 90px;
+    --container-width: 1200px;
+    
+    /* Borders & Shadows */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --radius-round: 50px;
+    
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+    
+    /* Z-Index */
+    --z-base: 1;
+    --z-nav: 100;
+    --z-fixed: 1000;
+    --z-modal: 9000;
+}

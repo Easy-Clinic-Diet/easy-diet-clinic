@@ -1,0 +1,170 @@
+/* ==========================================================
+   Easy Diet Clinic
+   Utility Classes
+   Version: 1.0
+   ========================================================== */
+
+/* ==========================================================
+   DISPLAY
+   ========================================================== */
+
+.edc-flex{
+    display:flex;
+}
+
+.edc-inline-flex{
+    display:inline-flex;
+}
+
+.edc-grid{
+    display:grid;
+}
+
+.edc-block{
+    display:block;
+}
+
+.edc-hidden{
+    display:none;
+}
+
+/* ==========================================================
+   FLEX ALIGNMENT
+   ========================================================== */
+
+.edc-flex-center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.edc-flex-between{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.edc-flex-column{
+    display:flex;
+    flex-direction:column;
+}
+
+/* ==========================================================
+   TEXT ALIGNMENT
+   ========================================================== */
+
+.edc-text-left{
+    text-align:left;
+}
+
+.edc-text-center{
+    text-align:center;
+}
+
+.edc-text-right{
+    text-align:right;
+}
+
+/* ==========================================================
+   WIDTH
+   ========================================================== */
+
+.edc-w-100{
+    width:100%;
+}
+
+.edc-h-100{
+    height:100%;
+}
+
+/* ==========================================================
+   BORDER RADIUS
+   ========================================================== */
+
+.edc-rounded-sm{
+    border-radius:var(--radius-sm);
+}
+
+.edc-rounded{
+    border-radius:var(--radius-md);
+}
+
+.edc-rounded-lg{
+    border-radius:var(--radius-lg);
+}
+
+.edc-rounded-xl{
+    border-radius:var(--radius-xl);
+}
+
+.edc-rounded-pill{
+    border-radius:var(--radius-pill);
+}
+
+/* ==========================================================
+   SHADOWS
+   ========================================================== */
+
+.edc-shadow-sm{
+    box-shadow:var(--shadow-sm);
+}
+
+.edc-shadow{
+    box-shadow:var(--shadow-md);
+}
+
+.edc-shadow-lg{
+    box-shadow:var(--shadow-lg);
+}
+
+/* ==========================================================
+   OVERFLOW
+   ========================================================== */
+
+.edc-overflow-hidden{
+    overflow:hidden;
+}
+
+/* ==========================================================
+   POSITION
+   ========================================================== */
+
+.edc-relative{
+    position:relative;
+}
+
+.edc-absolute{
+    position:absolute;
+}
+
+/* ==========================================================
+   IMAGE
+   ========================================================== */
+
+.edc-img-cover{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.edc-img-contain{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+/* ==========================================================
+   TRANSITIONS
+   ========================================================== */
+
+.edc-transition{
+    transition:all var(--transition-normal);
+}
+
+/* ==========================================================
+   CURSOR
+   ========================================================== */
+
+.edc-pointer{
+    cursor:pointer;
+}

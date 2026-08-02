@@ -1,0 +1,488 @@
+/* =====================================================
+   GLOBAL COMPONENTS & TYPOGRAPHY
+===================================================== */
+.edc-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    font-family: var(--font-ui);
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: var(--radius-round);
+    transition: var(--transition-normal);
+    cursor: pointer;
+    text-align: center;
+    border: 2px solid transparent;
+}
+
+.edc-btn-lg {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+}
+
+.edc-btn-primary {
+    background: var(--primary-color);
+    color: var(--text-light);
+    box-shadow: var(--shadow-md);
+}
+
+.edc-btn-primary:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    color: var(--text-light);
+}
+
+.edc-btn-outline {
+    background: transparent;
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.edc-btn-outline:hover {
+    background: var(--primary-color);
+    color: var(--text-light);
+}
+
+.edc-section {
+    padding: var(--space-24) 0;
+}
+
+.edc-section-tag {
+    display: inline-block;
+    font-family: var(--font-ui);
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: var(--space-2);
+}
+
+.edc-section-title {
+    font-family: var(--font-heading);
+    font-size: 2.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--text-primary);
+    margin-bottom: var(--space-4);
+}
+
+.edc-section-subtitle {
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.edc-section-header {
+    text-align: center;
+    margin-bottom: var(--space-16);
+}
+
+.edc-body-text {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-bottom: var(--space-6);
+}
+
+/* =====================================================
+   HEADER & NAVBAR
+===================================================== */
+.edc-header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: var(--z-fixed);
+}
+
+.edc-announcement-bar {
+    background: var(--primary-color);
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.edc-announcement-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 44px;
+}
+
+.edc-announcement-text {
+    margin: 0;
+    font-weight: 500;
+}
+
+.edc-announcement-phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.edc-announcement-phone:hover {
+    opacity: 0.85;
+}
+
+.edc-navbar {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.edc-navbar-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: var(--header-height);
+}
+
+.edc-logo img {
+    height: 65px;
+    width: auto;
+}
+
+.edc-nav-list {
+    display: flex;
+    align-items: center;
+    gap: var(--space-8);
+    list-style: none;
+    margin: 0;
+}
+
+.edc-nav-link {
+    font-weight: 500;
+    color: var(--text-primary);
+    position: relative;
+    padding-bottom: 4px;
+}
+
+.edc-nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary-color);
+    transition: var(--transition-fast);
+}
+
+.edc-nav-link:hover::after, 
+.edc-nav-link[aria-current="page"]::after {
+    width: 100%;
+}
+
+.edc-nav-toggle {
+    display: none;
+}
+
+/* =====================================================
+   HERO SECTION
+===================================================== */
+.edc-hero {
+    position: relative;
+    padding: var(--space-16) 0;
+    background: linear-gradient(135deg, var(--bg-main) 0%, #E8F5E9 100%);
+    overflow: hidden;
+}
+
+.edc-hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--space-12);
+    align-items: center;
+}
+
+.edc-hero-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: rgba(46, 125, 50, 0.1);
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: var(--radius-round);
+    margin-bottom: var(--space-4);
+}
+
+.edc-hero-title {
+    font-family: var(--font-heading);
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--text-primary);
+    margin-bottom: var(--space-4);
+}
+
+.edc-hero-title span {
+    color: var(--primary-color);
+}
+
+.edc-hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    margin-bottom: var(--space-8);
+    max-width: 600px;
+}
+
+.edc-hero-actions {
+    display: flex;
+    gap: var(--space-4);
+    margin-bottom: var(--space-10);
+}
+
+.edc-hero-stats {
+    display: flex;
+    gap: var(--space-8);
+    border-top: 1px solid rgba(0,0,0,0.1);
+    padding-top: var(--space-6);
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-number {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.edc-hero-image-placeholder {
+    width: 100%;
+    height: 500px;
+    background: var(--secondary-color);
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-6);
+    box-shadow: var(--shadow-lg);
+    position: relative;
+}
+
+.edc-glass-card {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    padding: var(--space-8);
+    border-radius: var(--radius-lg);
+    text-align: center;
+}
+
+.edc-glass-card i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: var(--space-4);
+}
+
+.edc-glass-card h3 {
+    font-family: var(--font-heading);
+    color: var(--text-primary);
+}
+
+/* =====================================================
+   ABOUT SECTION
+===================================================== */
+.edc-about-section {
+    background: var(--bg-surface);
+}
+
+.edc-about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: var(--space-16);
+    align-items: center;
+}
+
+.edc-about-card-stack {
+    position: relative;
+    width: 100%;
+}
+
+.edc-about-main-box {
+    background: linear-gradient(135deg, #F1F8E9 0%, #E8F5E9 100%);
+    border: 1px solid rgba(46, 125, 50, 0.15);
+    border-radius: var(--radius-xl);
+    padding: var(--space-12);
+    text-align: center;
+    box-shadow: var(--shadow-md);
+}
+
+.edc-about-main-box i {
+    font-size: 4rem;
+    color: var(--primary-color);
+    margin-bottom: var(--space-4);
+}
+
+.edc-about-main-box h3 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    margin-bottom: var(--space-3);
+}
+
+.edc-about-badge-float {
+    position: absolute;
+    bottom: -20px;
+    right: 20px;
+    background: var(--bg-surface);
+    padding: var(--space-3) var(--space-6);
+    border-radius: var(--radius-round);
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-weight: 600;
+    color: var(--primary-color);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.edc-about-badge-float i {
+    color: var(--accent-color);
+    font-size: 1.2rem;
+}
+
+.edc-pillar-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+    margin-top: var(--space-8);
+    margin-bottom: var(--space-8);
+}
+
+.edc-pillar-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-4);
+}
+
+.edc-pillar-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-round);
+    background: rgba(46, 125, 50, 0.1);
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+}
+
+.edc-pillar-text h4 {
+    font-family: var(--font-ui);
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: var(--space-1);
+    color: var(--text-primary);
+}
+
+.edc-pillar-text p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* =====================================================
+   SERVICES SECTION
+===================================================== */
+.edc-services-section {
+    background: var(--bg-main);
+}
+
+.edc-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-8);
+}
+
+.edc-service-card {
+    background: var(--bg-surface);
+    padding: var(--space-8);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    transition: var(--transition-normal);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.edc-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: rgba(46, 125, 50, 0.2);
+}
+
+.edc-service-icon {
+    width: 64px;
+    height: 64px;
+    background: rgba(46, 125, 50, 0.08);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-6);
+    color: var(--primary-color);
+    font-size: 1.75rem;
+    transition: var(--transition-fast);
+}
+
+.edc-service-card:hover .edc-service-icon {
+    background: var(--primary-color);
+    color: var(--text-light);
+}
+
+.edc-service-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    margin-bottom: var(--space-3);
+    color: var(--text-primary);
+}
+
+.edc-service-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: var(--space-6);
+    flex-grow: 1;
+}
+
+.edc-service-link {
+    font-family: var(--font-ui);
+    font-weight: 600;
+    color: var(--primary-color);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    transition: var(--transition-fast);
+}
+
+.edc-service-card:hover .edc-service-link {
+    color: var(--secondary-color);
+    gap: var(--space-3);
+}
+
+/* Skip Link Utility */
+.edc-skip-link {
+    position: absolute;
+    left: -9999px;
+    z-index: 999;
+    padding: 1em;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+}
+.edc-skip-link:focus {
+    left: 50%;
+    transform: translateX(-50%);
+}
